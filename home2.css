@@ -350,15 +350,13 @@ input, select, textarea {
 }
 
 /* ==========================================================================
-   SEÇÃO 1: HERO (PRIMEIRA DOBRA OTIMIZADA PARA NOTEBOOKS)
+   SEÇÃO 1: HERO (PRIMEIRA DOBRA OTIMIZADA)
    ========================================================================== */
 .pm-hero-section {
-  padding-top: 8px;
+  padding-top: 24px;
   padding-bottom: 0;
-  min-height: calc(100vh - 65px);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
 }
 
 .pm-hero-grid {
@@ -366,8 +364,6 @@ input, select, textarea {
   grid-template-columns: 1.15fr 0.85fr;
   align-items: center;
   gap: 36px;
-  margin-top: auto;
-  margin-bottom: auto;
 }
 
 .pm-hero-tag {
@@ -529,7 +525,7 @@ input, select, textarea {
    SEÇÃO 2: ÁREAS DE ATUAÇÃO
    ========================================================================== */
 .pm-areas-section {
-  padding: 80px 0;
+  padding: 28px 0 80px;
 }
 
 .pm-areas-tag-row {
@@ -682,7 +678,7 @@ input, select, textarea {
 .pm-guide-header {
   text-align: center;
   max-width: 760px;
-  margin: 0 auto 48px auto;
+  margin: 0 auto 36px auto;
 }
 
 .pm-guide-title {
@@ -691,7 +687,7 @@ input, select, textarea {
   font-weight: 600;
   color: var(--pm-burgundy);
   margin-top: 16px;
-  margin-bottom: 12px;
+  margin-bottom: 0;
 }
 
 .pm-guide-subtitle {

@@ -206,11 +206,42 @@ input, select, textarea {
   padding: 14px 0;
 }
 
-/* Logo Tipográfico */
+/* Logo: monograma PM vinho + nome */
 .pm-brand {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
   text-decoration: none;
+}
+
+.pm-brand-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.pm-brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 600px) {
+  .pm-brand {
+    gap: 10px;
+  }
+
+  .pm-brand-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 9px;
+  }
+
+  .pm-brand .pm-brand-title {
+    font-size: 1.15rem;
+  }
 }
 
 .pm-brand-title {

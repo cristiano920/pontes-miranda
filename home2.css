@@ -281,6 +281,7 @@ input, select, textarea {
 }
 
 .pm-nav-dropdown:hover .pm-dropdown-menu,
+.pm-nav-dropdown:focus-within .pm-dropdown-menu,
 .pm-nav-dropdown.active .pm-dropdown-menu {
   display: flex;
 }
@@ -1269,6 +1270,7 @@ input, select, textarea {
 }
 
 .pm-footer-dropup:hover .pm-dropup-menu,
+.pm-footer-dropup:focus-within .pm-dropup-menu,
 .pm-footer-dropup.active .pm-dropup-menu {
   display: flex;
 }
@@ -1410,4 +1412,113 @@ input, select, textarea {
 
 .pm-modal-body p {
   margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   AJUSTES ANA LUIZA (2026-12-21): ÂNCORAS, CONTATO DIRETO E RODAPÉ
+   ========================================================================== */
+
+/* Seções ancoradas não ficam sob o header fixo */
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+/* Contato direto, antes do formulário */
+.pm-contact-direct {
+  margin-bottom: 32px;
+}
+
+.pm-contact-direct-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--pm-text-muted);
+  margin-bottom: 6px;
+}
+
+.pm-contact-phone {
+  display: inline-block;
+  font-family: var(--pm-font-serif);
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--pm-burgundy);
+  border-bottom: 2px solid var(--pm-burgundy);
+  padding-bottom: 2px;
+  margin-bottom: 18px;
+}
+
+.pm-contact-phone:hover {
+  color: var(--pm-burgundy-hover);
+  border-bottom-color: var(--pm-burgundy-hover);
+}
+
+.pm-contact-channels {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pm-contact-channels a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--pm-text-body);
+  width: fit-content;
+}
+
+.pm-contact-channels a:hover {
+  color: var(--pm-burgundy);
+}
+
+.pm-contact-channels svg {
+  width: 18px;
+  height: 18px;
+  color: var(--pm-burgundy);
+  flex-shrink: 0;
+}
+
+/* Contatos principais no rodapé */
+.pm-footer-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 36px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--pm-border);
+  font-size: 0.92rem;
+  color: var(--pm-text-body);
+}
+
+.pm-footer-contacts a,
+.pm-footer-places {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.pm-footer-contacts a:hover {
+  color: var(--pm-burgundy);
+}
+
+.pm-footer-contacts svg {
+  width: 17px;
+  height: 17px;
+  color: var(--pm-burgundy);
+  flex-shrink: 0;
+}
+
+.pm-footer-contacts strong {
+  color: var(--pm-burgundy);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .pm-footer-contacts {
+    flex-direction: column;
+    gap: 14px;
+  }
 }

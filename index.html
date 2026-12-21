@@ -15,12 +15,49 @@
     <meta name="description" content="Atuação jurídica para pessoas, profissionais e empresas, com análise criteriosa, orientação clara e condução próxima de cada caso. Brasília · Atendimento em todo o Brasil.">
     <meta name="keywords" content="Pontes Miranda Advogados, Amanda Pontes, Jéssica Miranda, advocacia Brasília, direito à saúde, direito médico, direito empresarial, contratos, cível, família e sucessões, tributário, criminal, trabalhista">
     
+    <link rel="canonical" href="https://pontesmirandaadv.com.br/">
+    <meta name="robots" content="index, follow">
+
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://pontesmiranda.adv.br/">
+    <meta property="og:site_name" content="Pontes Miranda Advogados">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://pontesmirandaadv.com.br/">
     <meta property="og:title" content="Pontes Miranda Advogados | Defesa firme. Estratégia para decisões importantes.">
     <meta property="og:description" content="Atuação jurídica para pessoas, profissionais e empresas, com análise criteriosa, orientação clara e condução próxima de cada caso.">
-    <meta property="og:image" content="assets/foto_amanda_jessica_studio.jpg">
+    <meta property="og:image" content="https://pontesmirandaadv.com.br/assets/foto_amanda_jessica_studio.jpg">
+
+    <!-- Dados estruturados (Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LegalService", "Attorney"],
+      "name": "Pontes Miranda Advogados",
+      "url": "https://pontesmirandaadv.com.br/",
+      "telephone": "+55-61-99152-1044",
+      "email": "contato@pontesmirandaadv.com.br",
+      "sameAs": ["https://www.instagram.com/pontesmirandaadvogados/"],
+      "areaServed": [
+        { "@type": "City", "name": "Brasília" },
+        { "@type": "City", "name": "Belo Horizonte" },
+        { "@type": "Country", "name": "Brasil" }
+      ],
+      "founder": [
+        { "@type": "Person", "name": "Amanda Pontes" },
+        { "@type": "Person", "name": "Jéssica Miranda" }
+      ],
+      "knowsAbout": [
+        "Direito à Saúde",
+        "Direito Médico",
+        "Empresarial e Contratos",
+        "Cível e Patrimonial",
+        "Família e Sucessões",
+        "Tributário e Administrativo",
+        "Direito Criminal",
+        "Direito Trabalhista"
+      ]
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,10 +95,10 @@
 
                     <!-- Dropdown Áreas de Atuação -->
                     <div class="pm-nav-dropdown">
-                        <button type="button" class="pm-nav-link pm-dropdown-toggle">
+                        <a href="#areas" class="pm-nav-link pm-dropdown-toggle" aria-haspopup="true">
                             <span>Áreas de Atuação</span>
                             <i data-lucide="chevron-down" class="pm-dropdown-icon"></i>
-                        </button>
+                        </a>
                         <div class="pm-dropdown-menu">
                             <a href="#areas" class="pm-dropdown-item" data-area="Direito à Saúde">Direito à Saúde</a>
                             <a href="#areas" class="pm-dropdown-item" data-area="Direito Médico">Direito Médico</a>
@@ -513,17 +550,32 @@
                             Conte-nos o que você precisa. Nossa equipe orientará os próximos passos para o atendimento.
                         </p>
 
+                        <div class="pm-contact-direct">
+                            <span class="pm-contact-direct-label">Chame direto no WhatsApp</span>
+                            <a class="pm-contact-phone" href="https://wa.me/5561991521044?text=Ol%C3%A1%21%20Gostaria%20de%20iniciar%20um%20atendimento%20com%20a%20Pontes%20Miranda%20Advogados." target="_blank" rel="noopener noreferrer">(61) 99152-1044</a>
+                            <div class="pm-contact-channels">
+                                <a href="mailto:contato@pontesmirandaadv.com.br">
+                                    <i data-lucide="mail"></i>
+                                    <span>contato@pontesmirandaadv.com.br</span>
+                                </a>
+                                <a href="https://www.instagram.com/pontesmirandaadvogados/" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="instagram"></i>
+                                    <span>@pontesmirandaadvogados</span>
+                                </a>
+                            </div>
+                        </div>
+
                         <div class="pm-contact-line"></div>
 
                         <div class="pm-contact-location">
-                            Brasília &nbsp;·&nbsp; Atendimento em todo o Brasil
+                            Brasília &nbsp;·&nbsp; Belo Horizonte (atendimento online) &nbsp;·&nbsp; Atendimento em todo o Brasil
                         </div>
                     </div>
 
                     <!-- Coluna Direita: Formulário -->
                     <div class="pm-form-card">
                         <h3 class="pm-form-title">Conte-nos o que você precisa</h3>
-                        <p class="pm-form-subtitle">Preencha os campos abaixo para iniciar o contato pelo WhatsApp.</p>
+                        <p class="pm-form-subtitle">Se preferir, preencha os campos abaixo para já enviar o seu caso pelo WhatsApp.</p>
 
                         <form id="pmLeadForm" class="pm-form">
                             <div class="pm-form-group">
@@ -600,10 +652,10 @@
                     
                     <!-- Dropup Áreas de Atuação no Rodapé -->
                     <div class="pm-footer-dropup">
-                        <button type="button" class="pm-footer-link pm-dropup-toggle">
+                        <a href="#areas" class="pm-footer-link pm-dropup-toggle" aria-haspopup="true">
                             <span>Áreas de Atuação</span>
                             <i data-lucide="chevron-up" class="pm-dropdown-icon"></i>
-                        </button>
+                        </a>
                         <div class="pm-dropup-menu">
                             <a href="#areas" class="pm-dropdown-item" data-area="Direito à Saúde">Direito à Saúde</a>
                             <a href="#areas" class="pm-dropdown-item" data-area="Direito Médico">Direito Médico</a>
@@ -619,6 +671,25 @@
                     <a href="#faq" class="pm-footer-link">Dúvidas</a>
                     <a href="#contato" class="pm-footer-link">Contato</a>
                 </div>
+            </div>
+
+            <div class="pm-footer-contacts">
+                <a href="https://wa.me/5561991521044?text=Ol%C3%A1%21%20Gostaria%20de%20iniciar%20um%20atendimento%20com%20a%20Pontes%20Miranda%20Advogados." target="_blank" rel="noopener noreferrer">
+                    <i data-lucide="message-circle"></i>
+                    <span><strong>WhatsApp</strong> (61) 99152-1044</span>
+                </a>
+                <a href="mailto:contato@pontesmirandaadv.com.br">
+                    <i data-lucide="mail"></i>
+                    <span><strong>E-mail</strong> contato@pontesmirandaadv.com.br</span>
+                </a>
+                <a href="https://www.instagram.com/pontesmirandaadvogados/" target="_blank" rel="noopener noreferrer">
+                    <i data-lucide="instagram"></i>
+                    <span><strong>Instagram</strong> @pontesmirandaadvogados</span>
+                </a>
+                <span class="pm-footer-places">
+                    <i data-lucide="map-pin"></i>
+                    <span>Brasília &nbsp;·&nbsp; Belo Horizonte (atendimento online) &nbsp;·&nbsp; Todo o Brasil</span>
+                </span>
             </div>
 
             <div class="pm-footer-bottom">

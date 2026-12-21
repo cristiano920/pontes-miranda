@@ -40,7 +40,7 @@ function initNavbar() {
 function initMobileMenu() {
     const mobileToggle = document.getElementById('pmMobileToggle');
     const navMenu = document.getElementById('pmNavMenu');
-    const navLinks = document.querySelectorAll('.pm-nav-link:not(.pm-dropdown-toggle), .pm-dropdown-item');
+    const navLinks = document.querySelectorAll('.pm-nav-link, .pm-dropdown-item');
 
     if (!mobileToggle || !navMenu) return;
 
@@ -76,10 +76,9 @@ function initDropdowns() {
     const headerToggle = document.querySelector('.pm-nav-dropdown .pm-dropdown-toggle');
 
     if (headerDropdown && headerToggle) {
-        headerToggle.addEventListener('click', (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            headerDropdown.classList.toggle('active');
+        // Clique no item do menu rola para #areas (href); dropdown abre no hover/foco.
+        headerToggle.addEventListener('click', () => {
+            headerDropdown.classList.remove('active');
         });
     }
 
@@ -88,10 +87,8 @@ function initDropdowns() {
     const footerToggle = document.querySelector('.pm-footer-dropup .pm-dropup-toggle');
 
     if (footerDropup && footerToggle) {
-        footerToggle.addEventListener('click', (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            footerDropup.classList.toggle('active');
+        footerToggle.addEventListener('click', () => {
+            footerDropup.classList.remove('active');
         });
     }
 
@@ -110,7 +107,8 @@ function initDropdowns() {
 // 4. LINKS DE ÁREAS (CARDS, DROPDOWN, DROPUP, BOTÕES) -> FORMULÁRIO DE CONTATO
 // ==========================================================================
 function initAreaLinksInteractivity() {
-    const areaLinks = document.querySelectorAll('[data-area]');
+    // Itens do menu (dropdown/dropup) ficam de fora: eles rolam para #areas.
+    const areaLinks = document.querySelectorAll('[data-area]:not(.pm-dropdown-item)');
     const serviceSelect = document.getElementById('pmService');
 
     areaLinks.forEach(link => {
